@@ -110,7 +110,7 @@ section {
   border-radius: 50%;
   object-fit: cover;
   border: 4px solid rgba(255, 255, 255, 0.5);
-  margin-bottom: 1rem;
+  margin: 0 auto 1rem;
 }
 
 .hero-name {

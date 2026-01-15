@@ -272,6 +272,15 @@ section {
   color: #ffffff !important;
 }
 
+#map {
+  height: 300px;
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  border-radius: 16px;
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+}
+
 #contact h2 {
   text-align: center;
   font-size: 2rem;
@@ -294,6 +303,10 @@ section {
   display: flex !important;
   flex-direction: column !important;
   gap: 1.5rem !important;
+}
+
+#contact p {
+  justify-content: center;
 }
 
 #contact .bg-white {

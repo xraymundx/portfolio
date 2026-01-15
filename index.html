@@ -10,6 +10,10 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
   <!-- Tailwind CSS CDN -->
 <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Leaflet CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+  <!-- Leaflet JS -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
 
 </head>
 
@@ -225,36 +229,8 @@
         </p>
       </div>
 
-      <!-- Contact Form -->
-      <form class="bg-white p-8 rounded-xl shadow-sm border border-gray-200 space-y-5">
-        <input
-          type="text"
-          placeholder="Your Name"
-          required
-          class="w-full border border-gray-300 rounded-md px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600"
-        />
-
-        <input
-          type="email"
-          placeholder="Your Email"
-          required
-          class="w-full border border-gray-300 rounded-md px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600"
-        />
-
-        <textarea
-          rows="5"
-          placeholder="Your Message"
-          required
-          class="w-full border border-gray-300 rounded-md px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600"
-        ></textarea>
-
-        <button
-          type="submit"
-          class="w-full bg-blue-600 text-white py-3 rounded-md text-sm font-semibold hover:bg-blue-700 transition"
-        >
-          Send Message
-        </button>
-      </form>
+      <!-- Map -->
+      <div id="map"></div>
 
     </div>
   </div>

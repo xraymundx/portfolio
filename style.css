@@ -6,10 +6,11 @@
 }
 
 body {
-  background: #ffffff;
+  background: linear-gradient(180deg, #f8fafc 0%, #ffffff 100%);
   color: #1a202c;
   line-height: 1.7;
   font-size: 16px;
+  font-family: 'Inter', sans-serif;
 }
 
 .container {
@@ -48,46 +49,139 @@ nav a:hover {
 
 /* HERO SECTION */
 .hero-section {
-  padding: 100px 0 80px;
-  background: linear-gradient(135deg, #f8fafc 0%, #ffffff 100%);
+  padding: 120px 0 100px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  position: relative;
+  overflow: hidden;
 }
 
-.hero-sidebar {
-  max-width: 600px;
-  margin: 0 auto;
-  text-align: center;
+.hero-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="20" cy="20" r="2" fill="rgba(255,255,255,0.1)"/><circle cx="80" cy="80" r="2" fill="rgba(255,255,255,0.1)"/><circle cx="40" cy="60" r="1" fill="rgba(255,255,255,0.1)"/></svg>') repeat;
+  opacity: 0.5;
+}
+
+.hero-container {
   display: flex;
-  flex-direction: column;
   align-items: center;
+  gap: 60px;
+  max-width: 1200px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+
+.hero-left {
+  flex: 1;
+  text-align: center;
+  animation: fadeInLeft 1s ease-out;
 }
 
 .hero-image {
-  margin-bottom: 32px;
+  margin-bottom: 40px;
 }
 
 .hero-profile-image {
-  width: 200px;
-  height: 200px;
+  width: 280px;
+  height: 280px;
   object-fit: cover;
   border-radius: 50%;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
-  border: 4px solid #ffffff;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+  border: 6px solid rgba(255, 255, 255, 0.8);
+  transition: transform 0.3s ease;
 }
 
-.hero-sidebar h1 {
-  font-size: 36px;
-  font-weight: 700;
-  color: #1a202c;
-  margin-bottom: 20px;
-  line-height: 1.2;
+.hero-profile-image:hover {
+  transform: scale(1.05);
 }
 
-.hero-sidebar p {
+.hero-contact {
+  margin-top: 30px;
+  background: rgba(255, 255, 255, 0.1);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  border-radius: 15px;
+  padding: 25px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.hero-contact p {
+  margin-bottom: 12px;
   font-size: 16px;
-  color: #4a5568;
+  color: #ffffff;
+  font-weight: 500;
+}
+
+.hero-contact a {
+  color: #ffffff;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.hero-contact a:hover {
+  color: #e0e7ff;
+}
+
+.social-media {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.social-media a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+  background: rgba(255, 255, 255, 0.2);
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 50%;
+  font-size: 24px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  transition: all 0.3s ease;
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+}
+
+.social-media a:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: translateY(-3px) scale(1.1);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.social-icon {
+  font-size: 28px;
+  line-height: 1;
+}
+
+.hero-right {
+  flex: 1;
+  animation: fadeInRight 1s ease-out;
+}
+
+.hero-right h1 {
+  font-size: 48px;
+  font-weight: 800;
+  color: #ffffff;
+  margin-bottom: 25px;
+  line-height: 1.1;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.hero-right p {
+  font-size: 20px;
+  color: rgba(255, 255, 255, 0.9);
   line-height: 1.6;
-  margin-bottom: 16px;
   max-width: 500px;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
 }
 
 /* ABOUT SECTION */
@@ -179,21 +273,28 @@ nav a:hover {
 .item {
   border: 1px solid #e2e8f0;
   padding: 15px;
-  border-radius: 8px;
+  border-radius: 12px;
   background: #ffffff;
-  transition: box-shadow 0.3s ease;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
 }
 
 .project-image {
   width: 100%;
   height: auto;
-  border-radius: 6px;
+  border-radius: 8px;
   margin-bottom: 12px;
   object-fit: cover;
+  transition: transform 0.3s ease;
 }
 
 .item:hover {
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  transform: translateY(-5px);
+}
+
+.item:hover .project-image {
+  transform: scale(1.02);
 }
 
 .item h3 {
@@ -216,21 +317,50 @@ nav a:hover {
 
 .certificate-item {
   border: 1px solid #e2e8f0;
-  padding: 10px;
-  border-radius: 8px;
+  padding: 12px;
+  border-radius: 12px;
   background: #ffffff;
-  transition: box-shadow 0.3s ease;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
 }
 
 .certificate-item:hover {
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  transform: translateY(-3px);
 }
 
 .certificate-image {
   width: 100%;
   height: auto;
-  border-radius: 6px;
+  border-radius: 8px;
   object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.certificate-item:hover .certificate-image {
+  transform: scale(1.02);
+}
+
+@keyframes fadeInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeInRight {
+  from {
+    opacity: 0;
+    transform: translateX(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
 }
 
 /* Footer */
@@ -261,24 +391,46 @@ nav a:hover {
   }
 
   .hero-section {
-    padding: 80px 0 60px;
+    padding: 100px 0 80px;
   }
 
-  .hero-image {
-    margin-bottom: 24px;
+  .hero-container {
+    flex-direction: column;
+    text-align: center;
+    gap: 40px;
   }
 
   .hero-profile-image {
-    width: 150px;
-    height: 150px;
+    width: 200px;
+    height: 200px;
   }
 
-  .hero-sidebar h1 {
-    font-size: 28px;
+  .hero-contact {
+    margin-top: 25px;
+    padding: 20px;
   }
 
-  .hero-sidebar p {
-    font-size: 14px;
+  .social-media {
+    margin-top: 25px;
+    gap: 15px;
+  }
+
+  .social-media a {
+    width: 50px;
+    height: 50px;
+    font-size: 20px;
+  }
+
+  .social-icon {
+    font-size: 24px;
+  }
+
+  .hero-right h1 {
+    font-size: 36px;
+  }
+
+  .hero-right p {
+    font-size: 18px;
   }
 
   .about-section {

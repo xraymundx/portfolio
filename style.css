@@ -170,18 +170,45 @@ nav a:hover {
 }
 
 /* Projects */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+
+.item {
+  border: 1px solid #e2e8f0;
+  padding: 15px;
+  border-radius: 8px;
+  background: #ffffff;
+  transition: box-shadow 0.3s ease;
+}
+
+.project-image {
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+  margin-bottom: 12px;
+  object-fit: cover;
+}
+
+.item:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
 .item h3 {
-  font-size: 18px;
+  font-size: 16px;
   margin-bottom: 8px;
 }
 
 .item p {
+  font-size: 14px;
   color: #4a5568;
-  margin-bottom: 12px;
+  margin-bottom: 10px;
 }
 
 .item a {
-  font-size: 14px;
+  font-size: 13px;
   text-decoration: none;
   color: #2563eb;
 }
@@ -251,6 +278,10 @@ nav a:hover {
   }
 
   .skills {
+    grid-template-columns: 1fr;
+  }
+
+  .projects-grid {
     grid-template-columns: 1fr;
   }
 

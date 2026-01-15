@@ -6,20 +6,22 @@
 }
 
 body {
-  color: #111;
-  background: #fff;
+  background: #ffffff;
+  color: #1a202c;
   line-height: 1.7;
+  font-size: 16px;
 }
 
 .container {
-  max-width: 900px;
-  margin: auto;
+  max-width: 880px;
+  margin: 0 auto;
   padding: 0 20px;
 }
 
+/* Header */
 .header {
-  border-bottom: 1px solid #e5e7eb;
-  padding: 20px 0;
+  border-bottom: 1px solid #e2e8f0;
+  padding: 24px 0;
 }
 
 .nav {
@@ -29,45 +31,128 @@ body {
 }
 
 .logo {
-  font-size: 18px;
   font-weight: 600;
+  font-size: 18px;
 }
 
 nav a {
-  margin-left: 20px;
+  margin-left: 24px;
   text-decoration: none;
-  color: #111;
   font-size: 14px;
+  color: #4a5568;
 }
 
-.hero {
-  padding: 80px 0 60px;
+nav a:hover {
+  color: #2563eb;
 }
 
-.hero h2 {
+/* HERO SECTION */
+.hero-section {
+  padding: 100px 0 80px;
+  background: linear-gradient(135deg, #f8fafc 0%, #ffffff 100%);
+}
+
+.hero-sidebar {
+  max-width: 600px;
+  margin: 0 auto;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.hero-image {
+  margin-bottom: 32px;
+}
+
+.hero-profile-image {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 50%;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  border: 4px solid #ffffff;
+}
+
+.hero-sidebar h1 {
+  font-size: 36px;
+  font-weight: 700;
+  color: #1a202c;
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+
+.hero-sidebar p {
+  font-size: 16px;
+  color: #4a5568;
+  line-height: 1.6;
+  margin-bottom: 16px;
+  max-width: 500px;
+}
+
+/* ABOUT SECTION */
+.about-section {
+  padding: 80px 0;
+  background: #ffffff;
+}
+
+.about-section h2 {
   font-size: 32px;
   font-weight: 600;
+  color: #1a202c;
+  margin-bottom: 40px;
+  text-align: center;
 }
 
-.hero p {
-  max-width: 500px;
-  margin-top: 10px;
-  color: #444;
+.about-content {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
 }
 
-.section {
-  padding: 60px 0;
+.about-text {
+  flex: 1;
 }
 
-.section.alt {
-  background: #fafafa;
-}
-
-.section h3 {
-  font-size: 20px;
+.about-text p {
   margin-bottom: 20px;
+  line-height: 1.7;
+  color: #4a5568;
+  font-size: 18px;
 }
 
+.about-image {
+  flex-shrink: 0;
+  order: -1;
+}
+
+.profile-image {
+  width: 220px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.about-text p {
+  margin-bottom: 16px;
+  color: #4a5568;
+}
+
+/* Sections */
+.section {
+  padding: 70px 0;
+}
+
+.section-muted {
+  background: #f9fafb;
+}
+
+.section-title {
+  font-size: 22px;
+  margin-bottom: 32px;
+}
+
+/* Skills */
 .skills {
   list-style: none;
   display: grid;
@@ -76,23 +161,23 @@ nav a {
 }
 
 .skills li {
+  border: 1px solid #e2e8f0;
   padding: 10px;
-  border: 1px solid #e5e7eb;
-  font-size: 14px;
+  border-radius: 6px;
+  text-align: center;
+  font-size: 12px;
+  background: #ffffff;
 }
 
-.item {
-  margin-bottom: 25px;
-}
-
-.item h4 {
-  font-size: 16px;
-  font-weight: 600;
+/* Projects */
+.item h3 {
+  font-size: 18px;
+  margin-bottom: 8px;
 }
 
 .item p {
-  font-size: 14px;
-  color: #555;
+  color: #4a5568;
+  margin-bottom: 12px;
 }
 
 .item a {
@@ -101,10 +186,75 @@ nav a {
   color: #2563eb;
 }
 
+/* Footer */
 .footer {
-  border-top: 1px solid #e5e7eb;
+  border-top: 1px solid #e2e8f0;
+  padding: 32px 0;
   text-align: center;
-  padding: 20px 0;
   font-size: 14px;
-  color: #555;
+  color: #718096;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .nav {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+  }
+
+  nav a {
+    margin-left: 0;
+  }
+
+  .hero-section {
+    padding: 80px 0 60px;
+  }
+
+  .hero-image {
+    margin-bottom: 24px;
+  }
+
+  .hero-profile-image {
+    width: 150px;
+    height: 150px;
+  }
+
+  .hero-sidebar h1 {
+    font-size: 28px;
+  }
+
+  .hero-sidebar p {
+    font-size: 14px;
+  }
+
+  .about-section {
+    padding: 60px 0;
+  }
+
+  .about-section h2 {
+    font-size: 28px;
+  }
+
+  .about-content {
+    text-align: center;
+  }
+
+  .about-text p {
+    font-size: 16px;
+  }
+
+  .skills {
+    grid-template-columns: 1fr;
+  }
+
+  .section {
+    padding: 40px 0;
+  }
 }

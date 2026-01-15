@@ -2,10 +2,10 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Raymund D. Macapondag | Web Developer</title>
 
-  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="style.css" />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 </head>
 
@@ -13,12 +13,11 @@
 
 <header class="header">
   <div class="container nav">
-    <h1 class="logo">Raymund</h1>
-    <nav>
+    <div class="logo">Raymund D. Macapondag</div>
+    <nav aria-label="Primary Navigation">
       <a href="#about">About</a>
       <a href="#skills">Skills</a>
       <a href="#projects">Projects</a>
-      <a href="#certificates">Certificates</a>
       <a href="#contact">Contact</a>
     </nav>
   </div>
@@ -26,78 +25,90 @@
 
 <main>
 
-<section class="hero">
+<main>
+
+<!-- HERO SECTION -->
+<section class="hero-section">
   <div class="container">
-    <h2>Web Developer</h2>
-    <p>
-      I build clean, responsive, and user-focused web applications using modern technologies.
-    </p>
+    <aside class="hero-sidebar">
+      <div class="hero-image">
+        <img src="./images/hero-banner.jpg" alt="Portrait of Raymund D. Macapondag" class="hero-profile-image">
+      </div>
+      <h1>Web Developer</h1>
+      <p>
+        I build clean, responsive web applications using modern technologies.
+        Currently seeking opportunities for On-the-Job Training.
+      </p>
+    </aside>
   </div>
 </section>
 
-<section id="about" class="section">
+<!-- ABOUT SECTION -->
+<section class="about-section" id="about">
   <div class="container">
-    <h3>About</h3>
-    <p>
-      I am an aspiring web developer with experience in front-end development using HTML, CSS, JavaScript, and React.
-      I am seeking opportunities to learn, contribute, and grow through professional projects and On-the-Job Training.
-    </p>
+    <h2>About Me</h2>
+
+    <div class="about-content">
+      <div class="about-text">
+        <p>
+          I am a passionate web developer focused on creating user-friendly and accessible digital experiences.
+          My primary focus is front-end development using HTML, CSS, JavaScript, and React.
+        </p>
+        <p>
+          I am currently seeking an On-the-Job Training opportunity where I can apply my skills,
+          learn from professionals, and contribute to real-world projects.
+        </p>
+      </div>
+    </div>
   </div>
 </section>
 
-<section id="skills" class="section alt">
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section">
   <div class="container">
-    <h3>Skills</h3>
+    <h2 class="section-title">Skills</h2>
+
     <ul class="skills">
-      <li>HTML & CSS</li>
+      <li>HTML5</li>
+      <li>CSS3</li>
       <li>JavaScript (ES6+)</li>
       <li>React</li>
       <li>Python</li>
       <li>Git & GitHub</li>
+      <li>Responsive Design</li>
+      <li>Basic UI/UX Principles</li>
     </ul>
   </div>
 </section>
 
-<section id="projects" class="section">
+<!-- PROJECTS -->
+<section id="projects" class="section section-muted">
   <div class="container">
-    <h3>Projects</h3>
+    <h2 class="section-title">Projects</h2>
 
-    <div class="item">
-      <h4>Flashcard Web Application</h4>
+    <article class="item">
+      <h3>Flashcard Web Application</h3>
       <p>
-        A simple flashcard system designed to help users study efficiently.
-        Focused on usability, responsiveness, and clean interface design.
+        A web-based flashcard system designed to help users study efficiently.
+        Built with a focus on simplicity, responsiveness, and clean UI design.
       </p>
-      <a href="https://github.com/xraymundx/flashcardApp.git" target="_blank" rel="noopener noreferrer">
+      <a href="https://github.com/xraymundx/flashcardApp.git" target="_blank" rel="noopener">
         View on GitHub →
       </a>
-    </div>
-
+    </article>
   </div>
 </section>
 
-<section id="certificates" class="section alt">
-  <div class="container">
-    <h3>Certificates</h3>
-
-    <div class="item">
-      <h4>Hour of Code Campaign – AI Ready ASEAN Programme</h4>
-      <p>September 4, 2025 · Online · ASEAN Foundation / Google.org</p>
-    </div>
-
-    <div class="item">
-      <h4>Introduction to IT Acquisition</h4>
-      <p>September 3, 2025 · Online · Manuel C. Ramos (ITDC)</p>
-    </div>
-
-  </div>
-</section>
-
+<!-- CONTACT -->
 <section id="contact" class="section">
   <div class="container">
-    <h3>Contact</h3>
+    <h2 class="section-title">Contact</h2>
+
     <p>📍 San Miguel, Manolo Fortich, Bukidnon</p>
-    <p>📧 raymundmacapondag113@gmail.com</p>
+    <p>📧 <a href="mailto:raymundmacapondag113@gmail.com">raymundmacapondag113@gmail.com</a></p>
     <p>📞 0926 253 0113</p>
   </div>
 </section>
@@ -108,6 +119,6 @@
   <p>© 2024 Raymund D. Macapondag</p>
 </footer>
 
-<script src="scrip.js"></script>
+<script src="script.js"></script>
 </body>
 </html>

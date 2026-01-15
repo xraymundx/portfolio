@@ -1,0 +1,110 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  color: #111;
+  background: #fff;
+  line-height: 1.7;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 0 20px;
+}
+
+.header {
+  border-bottom: 1px solid #e5e7eb;
+  padding: 20px 0;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #111;
+  font-size: 14px;
+}
+
+.hero {
+  padding: 80px 0 60px;
+}
+
+.hero h2 {
+  font-size: 32px;
+  font-weight: 600;
+}
+
+.hero p {
+  max-width: 500px;
+  margin-top: 10px;
+  color: #444;
+}
+
+.section {
+  padding: 60px 0;
+}
+
+.section.alt {
+  background: #fafafa;
+}
+
+.section h3 {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.skills {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 10px;
+}
+
+.skills li {
+  padding: 10px;
+  border: 1px solid #e5e7eb;
+  font-size: 14px;
+}
+
+.item {
+  margin-bottom: 25px;
+}
+
+.item h4 {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.item p {
+  font-size: 14px;
+  color: #555;
+}
+
+.item a {
+  font-size: 14px;
+  text-decoration: none;
+  color: #2563eb;
+}
+
+.footer {
+  border-top: 1px solid #e5e7eb;
+  text-align: center;
+  padding: 20px 0;
+  font-size: 14px;
+  color: #555;
+}

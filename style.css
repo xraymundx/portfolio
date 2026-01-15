@@ -207,10 +207,30 @@ nav a:hover {
   margin-bottom: 10px;
 }
 
-.item a {
-  font-size: 13px;
-  text-decoration: none;
-  color: #2563eb;
+/* Certificates */
+.certificates-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+}
+
+.certificate-item {
+  border: 1px solid #e2e8f0;
+  padding: 10px;
+  border-radius: 8px;
+  background: #ffffff;
+  transition: box-shadow 0.3s ease;
+}
+
+.certificate-item:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.certificate-image {
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+  object-fit: cover;
 }
 
 /* Footer */
@@ -282,6 +302,10 @@ nav a:hover {
   }
 
   .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .certificates-grid {
     grid-template-columns: 1fr;
   }
 
